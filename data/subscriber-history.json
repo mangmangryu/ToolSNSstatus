@@ -300,6 +300,18 @@
         "keyang": 4140,
         "festool": 3630
       }
+    },
+    {
+      "date": "2026-12-13",
+      "counts": {
+        "dewalt": 17800,
+        "stanley": 6270,
+        "milwaukee": 31500,
+        "bosch": 5420,
+        "makita": 4830,
+        "keyang": 4140,
+        "festool": 3630
+      }
     }
   ]
 }
